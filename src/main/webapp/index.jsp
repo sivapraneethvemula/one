@@ -60,6 +60,69 @@ html[data-theme="dark"] .icon-btn:hover{background:var(--brand);color:#171a20}
 html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
+
+/* NexusShop visual refresh — vivid, friendly and accessible */
+:root{
+ --ink:#20213a;--muted:#73758d;--paper:#f7f7ff;--line:#e8e7f4;
+ --brand:#7657e8;--brand2:#5b3bc9;--shadow:0 18px 48px rgba(63,48,140,.13);
+}
+body{background:radial-gradient(ellipse at 8% 12%,#eeeaff 0,transparent 32%),radial-gradient(ellipse at 92% 48%,#fff0e9 0,transparent 28%),var(--paper)}
+.announcement{background:linear-gradient(90deg,#4f35bb,#7957e9 48%,#e66c85);letter-spacing:.09em}
+header{background:#ffffffdf;border-bottom:1px solid #e5e1fa}
+.brand i{background:linear-gradient(135deg,#7657e8,#e66c85);box-shadow:0 7px 18px #7657e84d}
+.brand em{background:linear-gradient(90deg,#7657e8,#e66c85);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav a:hover,.link{color:#7657e8}
+.search:focus-within{border-color:#9c8af0;box-shadow:0 0 0 4px #7657e81c}
+.icon-btn:hover{background:linear-gradient(135deg,#7657e8,#e66c85);border-color:transparent;color:white}
+.hero-panel{background:#33245f;box-shadow:0 24px 65px #43318a2b}
+.hero-panel:before{background:linear-gradient(90deg,#211746ed 0%,#38266fc9 43%,#3a245c25 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+.eyebrow{color:#ffc978}
+.hero h1 span{background:linear-gradient(90deg,#ffd17d,#ff91a7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.primary{background:linear-gradient(110deg,#7657e8,#e66c85);box-shadow:0 9px 22px #7657e84a}
+.primary:hover{background:linear-gradient(110deg,#5b3bc9,#d94f70)}
+.benefit i{background:linear-gradient(135deg,#f0eaff,#ffe9ef);color:#7657e8}
+.kicker{color:#7657e8}
+.category{background:linear-gradient(145deg,#fff,#fbfaff);border-color:#e9e5fb}
+.category:nth-child(6n+1) i{background:#eee9ff;color:#7657e8}
+.category:nth-child(6n+2) i{background:#e4f5ff;color:#2996c9}
+.category:nth-child(6n+3) i{background:#ffedf0;color:#e45d7a}
+.category:nth-child(6n+4) i{background:#e8f7ef;color:#329b70}
+.category:nth-child(6n+5) i{background:#fff3df;color:#d58b25}
+.category:nth-child(6n) i{background:#fceafa;color:#bb58b4}
+.category:hover{border-color:#a99af0;box-shadow:0 15px 34px #7657e81a}
+.filter.active,.filter:hover{background:linear-gradient(110deg,#7657e8,#e66c85);border-color:transparent}
+.product{border-color:#e9e6f5;box-shadow:0 5px 18px #43318a08}
+.product:hover{box-shadow:0 18px 40px #43318a1b}
+.photo{background:linear-gradient(135deg,#f1edff,#fff0f2)}
+.tag{color:#5b3bc9}
+.tag.sale{background:linear-gradient(110deg,#e66c85,#f09a64)}
+.wish.on{color:#e65d83}
+.add{background:linear-gradient(110deg,#f4f0ff,#fff1f4);border-color:#e9e2ff;color:#5b3bc9}
+.add:hover{background:linear-gradient(110deg,#7657e8,#e66c85);color:white;border-color:transparent}
+.editorial-card{box-shadow:0 14px 34px #30205c1a}
+.editorial-copy small{color:#ffd17d}
+.deal{background:linear-gradient(125deg,#e9e5ff,#ffe8ed 65%,#fff0db);box-shadow:0 16px 38px #7657e817}
+.deal-copy .kicker{color:#7657e8}
+.time{background:#fff;box-shadow:0 4px 12px #4d3a8b12}
+.review{border-color:#e9e6f5;box-shadow:0 7px 22px #43318a08}
+.stars{color:#f0a83d}
+.newsletter{background:radial-gradient(circle at 90% 15%,#e66c8555,transparent 32%),linear-gradient(115deg,#30235f,#5540a5 65%,#7657e8);box-shadow:0 20px 45px #43318a2b}
+.newsletter .kicker{color:#ffd17d}
+.newsletter input:focus{border-color:#c6baff;box-shadow:0 0 0 3px #ffffff20}
+footer{background:linear-gradient(180deg,transparent,#f0effb)}
+.footer-col a:hover{color:#7657e8}
+.toast{background:linear-gradient(110deg,#30235f,#7657e8);box-shadow:0 12px 30px #43318a40}
+@media(max-width:720px){.hero-panel:before{background:linear-gradient(90deg,#211746ed,#38266f99),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85") center/cover}}
+html[data-theme="dark"] body{background:radial-gradient(ellipse at 8% 12%,#30234a 0,transparent 34%),radial-gradient(ellipse at 92% 48%,#3a2335 0,transparent 30%),var(--paper)}
+html[data-theme="dark"] header{background:#11151be8}
+html[data-theme="dark"] .brand em{background:linear-gradient(90deg,#aa98ff,#ff9aaf);-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-theme="dark"] .category{background:linear-gradient(145deg,#1d2430,#211f32);border-color:#343147}
+html[data-theme="dark"] .product,html[data-theme="dark"] .review{background:#1b222b;border-color:#343147}
+html[data-theme="dark"] .add{background:#29253b;border-color:#494064;color:#d7ceff}
+html[data-theme="dark"] .deal{background:linear-gradient(125deg,#292443,#382635 65%,#332b24)}
+html[data-theme="dark"] footer{background:linear-gradient(180deg,transparent,#171827)}
+html[data-theme="dark"] .benefit i{background:#2b2540;color:#c3b5ff}
+
 </style>
 </head>
 <body>
