@@ -148,6 +148,47 @@ footer{background:#fff}
 .toast{background:#292441}
 html[data-theme="dark"] body{background:radial-gradient(ellipse at 8% 12%,#30234a 0,transparent 34%),radial-gradient(ellipse at 92% 48%,#3a2335 0,transparent 30%),var(--paper)}
 
+
+/* Consistent hover zoom for every interactive button and button-like control */
+button,
+[role="button"],
+input[type="button"],
+input[type="submit"],
+input[type="reset"]{
+  transform:translateZ(0);
+  transform-origin:center;
+  transition:transform .2s cubic-bezier(.2,.75,.25,1),box-shadow .2s ease,filter .2s ease;
+}
+button:hover,
+[role="button"]:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover{
+  transform:scale(1.06);
+  box-shadow:0 8px 20px rgba(70,52,145,.14);
+  filter:saturate(1.08);
+  z-index:2;
+}
+button:active,
+[role="button"]:active,
+input[type="button"]:active,
+input[type="submit"]:active,
+input[type="reset"]:active{transform:scale(.98)}
+button:focus-visible,
+[role="button"]:focus-visible,
+input[type="button"]:focus-visible,
+input[type="submit"]:focus-visible,
+input[type="reset"]:focus-visible{
+  outline:3px solid #a99af0;
+  outline-offset:3px;
+}
+button:disabled,
+button[disabled]{cursor:not-allowed;transform:none;box-shadow:none;filter:none}
+@media(prefers-reduced-motion:reduce){
+  button,[role="button"],input[type="button"],input[type="submit"],input[type="reset"]{transition:none}
+  button:hover,[role="button"]:hover,input[type="button"]:hover,input[type="submit"]:hover,input[type="reset"]:hover{transform:none}
+}
+
 </style>
 </head>
 <body>
