@@ -123,6 +123,31 @@ html[data-theme="dark"] .deal{background:linear-gradient(125deg,#292443,#382635 
 html[data-theme="dark"] footer{background:linear-gradient(180deg,transparent,#171827)}
 html[data-theme="dark"] .benefit i{background:#2b2540;color:#c3b5ff}
 
+
+/* White-first theme: clean white canvas, crisp surfaces and subtle violet accents */
+:root{color-scheme:light;--ink:#25243a;--muted:#77758a;--paper:#ffffff;--line:#ecebf2;--brand:#7657e8;--brand2:#5b3bc9;--shadow:0 12px 34px rgba(43,35,88,.08)}
+body{background:#fff}
+.announcement{background:#fff;color:#55516a;border-bottom:1px solid #f0eef6}
+.announcement b{color:#7657e8}
+header{background:#fffffff2;border-bottom:1px solid #efedf5}
+.hero-panel{background:#f4f1ff;box-shadow:0 16px 40px rgba(43,35,88,.08)}
+.hero-panel:before{background:linear-gradient(90deg,#272044e8 0%,#3b2c68b8 48%,#3b2c6810 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+.benefit i{background:#f5f2ff;color:#7657e8}
+.category{background:#fff;border-color:#eeedf4;box-shadow:0 4px 15px rgba(43,35,88,.035)}
+.product,.review{background:#fff;border-color:#eeedf4;box-shadow:0 4px 16px rgba(43,35,88,.035)}
+.photo{background:#f7f6fb}
+.add{background:#f7f5ff;border-color:#ebe6ff;color:#6548d0}
+.deal{background:#f7f5ff;box-shadow:none}
+.time{background:#fff;box-shadow:0 3px 10px rgba(43,35,88,.07)}
+.newsletter{background:#f7f5ff;color:#292441;box-shadow:none;border:1px solid #eeeafb}
+.newsletter p{color:#77758a}
+.newsletter input{background:#fff;border-color:#e5e1f2;color:#25243a}
+.newsletter .kicker{color:#7657e8}
+.newsletter .primary{color:#fff}
+footer{background:#fff}
+.toast{background:#292441}
+html[data-theme="dark"] body{background:radial-gradient(ellipse at 8% 12%,#30234a 0,transparent 34%),radial-gradient(ellipse at 92% 48%,#3a2335 0,transparent 30%),var(--paper)}
+
 </style>
 </head>
 <body>
@@ -178,7 +203,7 @@ let seconds=24*60*60;function tick(){document.getElementById("hours").textConten
 // Theme switcher: remember the visitor's choice and fall back to system preference.
 const themeToggle=document.getElementById("themeToggle");
 const savedTheme=localStorage.getItem("nexusshop-theme");
-const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+const initialTheme=savedTheme||"light";
 function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#11151b":"#f7f6f2";}
 applyTheme(initialTheme);
 themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
