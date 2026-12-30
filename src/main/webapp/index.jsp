@@ -278,7 +278,7 @@ html[data-theme="dark"] .mobile-nav a{color:#f5f5f7}
 </style>
 </head>
 <body>
-<div class="announcement">A LITTLE SOMETHING EXTRA — <b>FREE SHIPPING</b> ON YOUR FIRST ORDER</div>
+<div class="announcement" role="region" aria-label="First order promotion">FIRST ORDER SPECIAL — <b>GET 50% OFF YOUR FIRST ORDER</b> &nbsp; <a href="#products" style="color:#fff;text-decoration:underline;font-weight:800">SHOP NOW →</a></div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
