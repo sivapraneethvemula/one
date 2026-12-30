@@ -189,6 +189,92 @@ button[disabled]{cursor:not-allowed;transform:none;box-shadow:none;filter:none}
   button:hover,[role="button"]:hover,input[type="button"]:hover,input[type="submit"]:hover,input[type="reset"]:hover{transform:none}
 }
 
+
+/* Apple-inspired design system */
+:root{
+ --ink:#1d1d1f;--muted:#6e6e73;--paper:#f5f5f7;--line:#d2d2d7;
+ --brand:#0071e3;--brand2:#0077ed;--shadow:0 8px 28px rgba(0,0,0,.07);
+ --max:1180px;
+}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;background:var(--paper);letter-spacing:-.01em}
+.announcement{background:#1d1d1f;color:#f5f5f7;letter-spacing:.02em;font-size:11px}
+.announcement b{color:#a8d4ff}
+header{background:rgba(255,255,255,.82);border-bottom:1px solid rgba(0,0,0,.08);backdrop-filter:saturate(180%) blur(22px)}
+.brand{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",sans-serif;font-size:22px;letter-spacing:-.8px}
+.brand i{background:#1d1d1f;border-radius:10px;box-shadow:none}
+.brand em{color:var(--brand);background:none;-webkit-text-fill-color:initial}
+nav{color:#515154;font-weight:600}
+nav a:hover,.link,.kicker{color:var(--brand)}
+.search,.icon-btn,.category,.product,.review,.filter,.sort{border-color:#e5e5ea;box-shadow:none}
+.search{border-radius:12px;background:#f5f5f7}
+.search:focus-within{border-color:#0071e3;box-shadow:0 0 0 3px rgba(0,113,227,.12)}
+.icon-btn{border-radius:50%;background:#f5f5f7}
+.icon-btn:hover{background:#1d1d1f;border-color:#1d1d1f;color:white}
+.hero-panel{border-radius:24px;background:#171717;box-shadow:0 18px 45px rgba(0,0,0,.10)}
+.hero-panel:before{background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.28) 58%,rgba(0,0,0,.04)),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+.eyebrow{color:#a8d4ff}
+.hero h1{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",sans-serif;font-weight:700;letter-spacing:-.045em}
+.hero h1 span{color:#a8d4ff;background:none;-webkit-text-fill-color:initial}
+.hero p{color:rgba(255,255,255,.78)}
+.btn{border-radius:999px;font-size:12px;font-weight:650;letter-spacing:0;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.primary{background:#0071e3;box-shadow:none}
+.primary:hover{background:#0077ed}
+.benefit i{background:#fff;color:#0071e3;border:1px solid #e5e5ea;border-radius:50%}
+.section h2,.deal-copy h2,.editorial-copy h3,.newsletter h2{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",sans-serif;letter-spacing:-.035em;font-weight:700}
+.category{border-radius:18px;background:#fff}
+.category i,.category:nth-child(n) i{background:#f5f5f7;color:#0071e3;border-radius:15px}
+.category:hover{border-color:#b8d8f8;box-shadow:0 10px 28px rgba(0,0,0,.06);transform:translateY(-2px)}
+.filter{border-radius:999px}
+.filter.active,.filter:hover{background:#1d1d1f;border-color:#1d1d1f;color:#fff}
+.sort{border-radius:10px}
+.product{border-radius:18px;background:#fff}
+.product:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,.09)}
+.photo{background:#f5f5f7}
+.photo img{transition:transform .45s ease}
+.product:hover .photo img{transform:scale(1.035)}
+.tag{border-radius:6px;background:rgba(255,255,255,.94);color:#1d1d1f}
+.tag.sale{background:#0071e3;color:#fff}
+.wish{border:1px solid rgba(0,0,0,.06)}
+.wish.on{color:#e5484d}
+.add{background:#f5f5f7;border:1px solid #e5e5ea;border-radius:10px;color:#1d1d1f}
+.add:hover{background:#1d1d1f;border-color:#1d1d1f;color:#fff}
+.editorial-card{border-radius:20px}
+.deal{background:#e8e8ed;border-radius:22px;box-shadow:none}
+.deal-copy p{color:#515154}
+.time{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.review{border-radius:18px;background:#fff}
+.newsletter{background:#1d1d1f;border-radius:22px;box-shadow:none}
+.newsletter .kicker{color:#a8d4ff}
+.newsletter input{background:#2c2c2e;border:1px solid #48484a;border-radius:999px}
+.newsletter input:focus{border-color:#a8d4ff;box-shadow:0 0 0 3px rgba(168,212,255,.14)}
+footer{background:transparent}
+.footer-col a:hover{color:#0071e3}
+.toast{background:#1d1d1f;border-radius:14px}
+.empty{border-radius:18px}
+html[data-theme="dark"]{
+ --ink:#f5f5f7;--muted:#a1a1a6;--paper:#000;--line:#38383a;
+ --brand:#2997ff;--brand2:#409cff;--shadow:0 12px 34px rgba(0,0,0,.35)
+}
+html[data-theme="dark"] header{background:rgba(22,22,23,.82);border-bottom-color:rgba(255,255,255,.1)}
+html[data-theme="dark"] .search,html[data-theme="dark"] .icon-btn,html[data-theme="dark"] .category,html[data-theme="dark"] .product,html[data-theme="dark"] .review,html[data-theme="dark"] .filter,html[data-theme="dark"] .sort{background:#1c1c1e;border-color:#38383a;color:#f5f5f7}
+html[data-theme="dark"] .search{background:#2c2c2e}
+html[data-theme="dark"] .benefit i,html[data-theme="dark"] .category i,html[data-theme="dark"] .category:nth-child(n) i{background:#2c2c2e;color:#2997ff;border-color:#38383a}
+html[data-theme="dark"] .filter.active,html[data-theme="dark"] .filter:hover{background:#2997ff;border-color:#2997ff;color:#000}
+html[data-theme="dark"] .tag{background:#2c2c2e;color:#f5f5f7}
+html[data-theme="dark"] .tag.sale{background:#2997ff;color:#000}
+html[data-theme="dark"] .add{background:#2c2c2e;border-color:#48484a;color:#f5f5f7}
+html[data-theme="dark"] .add:hover{background:#2997ff;border-color:#2997ff;color:#000}
+html[data-theme="dark"] .deal{background:#242426}
+html[data-theme="dark"] .deal-copy p{color:#c7c7cc}
+html[data-theme="dark"] .time{background:#2c2c2e;color:#f5f5f7}
+html[data-theme="dark"] .newsletter{background:#1c1c1e}
+html[data-theme="dark"] footer{background:transparent}
+html[data-theme="dark"] .footer-bottom{border-color:#38383a}
+html[data-theme="dark"] .mobile-nav{background:#1c1c1e;border-color:#38383a}
+html[data-theme="dark"] .mobile-nav a{color:#f5f5f7}
+@media(prefers-reduced-motion:reduce){.product:hover,.category:hover,.btn:hover{transform:none}}
+
 </style>
 </head>
 <body>
